@@ -102,9 +102,9 @@ importers:
       '@babel/core':
         specifier: ^7.25.0
         version: 7.29.0
-      '@repo/eslint-config':
+      '@repo/lint-config':
         specifier: workspace:*
-        version: link:../../packages/config-eslint
+        version: link:../../packages/config-lint
       '@repo/typescript-config':
         specifier: workspace:*
         version: link:../../packages/config-typescript
@@ -133,9 +133,9 @@ importers:
         specifier: ^19.0.0
         version: 19.2.6(react@19.2.6)
     devDependencies:
-      '@repo/eslint-config':
+      '@repo/lint-config':
         specifier: workspace:*
-        version: link:../../packages/config-eslint
+        version: link:../../packages/config-lint
       '@repo/typescript-config':
         specifier: workspace:*
         version: link:../../packages/config-typescript
@@ -155,7 +155,7 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
-  packages/config-eslint:
+  packages/config-lint:
     devDependencies:
       oxlint:
         specifier: ^1.63.0
@@ -172,9 +172,9 @@ importers:
         specifier: '>=0.74'
         version: 0.79.2(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.6)
     devDependencies:
-      '@repo/eslint-config':
+      '@repo/lint-config':
         specifier: workspace:*
-        version: link:../config-eslint
+        version: link:../config-lint
       '@repo/typescript-config':
         specifier: workspace:*
         version: link:../config-typescript

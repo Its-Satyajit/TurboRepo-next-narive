@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "extends": ["./packages/config-eslint/base.oxlintrc.json"],
+  "extends": ["./packages/config-lint/base.oxlintrc.json"],
   "ignorePatterns": [
     "**/node_modules/**",
     "**/.next/**",

@@ -1,62 +1,82 @@
-# TurboRepo — Next.js + React Native
+# TurboRepo Next Native
 
-A minimal monorepo powered by **Turborepo 2**, featuring a **Next.js 15** web app and a **React Native / Expo** mobile app with shared packages and the **Oxc toolchain** for linting.
+A high-performance, developer-first monorepo template featuring **Next.js 16** for Web and **Expo 55** for Mobile, powered by **TurboRepo** and **pnpm**.
 
-## What's inside
+[![Turbo](https://img.shields.io/badge/Turbo-2.9.9-000000?style=for-the-badge&logo=turborepo)](https://turbo.build/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.2.5-000000?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![Expo](https://img.shields.io/badge/Expo-55.0.0-000000?style=for-the-badge&logo=expo)](https://expo.dev/)
+[![pnpm](https://img.shields.io/badge/pnpm-10.33.0-F69220?style=for-the-badge&logo=pnpm)](https://pnpm.io/)
+[![Oxlint](https://img.shields.io/badge/Oxlint-1.63.0-5E9ED6?style=for-the-badge&logo=rust)](https://oxc.rs/docs/guide/usage/linter.html)
+
+---
+
+## Features
+
+- **Blazing Fast Linting**: Replaced ESLint with **Oxlint** for 50-100x faster linting powered by Rust.
+- **Universal Components**: Shared UI components across Web and Mobile via `@repo/ui`.
+- **Modern Stack**: Built with Next.js 16 (App Router) and Expo 55 (React Native).
+- **Workspace Optimized**: Managed by pnpm with strict dependency control and lightning-fast installations.
+- **Type Safe**: Unified TypeScript configurations shared across all projects.
+
+---
+
+## Project Structure
 
 ```text
-apps/
-  web/        → Next.js 15 (App Router, TypeScript)
-  mobile/     → React Native via Expo 53 + expo-router
-
-packages/
-  ui/                  → Shared component library
-  config-typescript/   → Shared tsconfig presets (base, nextjs, react-native)
-  config-eslint/       → Shared oxlint configs (base, next, react-native)
+.
+├── apps/
+│   ├── web/          # Next.js 16 Web Application
+│   └── mobile/       # Expo 55 / React Native Mobile Application
+├── packages/
+│   ├── ui/           # Shared UI component library
+│   ├── config-lint/  # Shared Oxlint configurations (formerly config-eslint)
+│   └── config-ts/    # Shared TypeScript configurations
+└── turbo.json        # TurboRepo build pipeline configuration
 ```
 
-## Toolchain
+---
 
-| Tool | Purpose |
-| :--- | :--- |
-| [Turborepo](https://turbo.build) | Task orchestration & caching |
-| [Next.js 15](https://nextjs.org) | Web app (App Router) |
-| [Expo 53](https://expo.dev) + expo-router | React Native app |
-| [TypeScript 5](https://typescriptlang.org) | Type safety across all packages |
-| [oxlint](https://oxc.rs/docs/guide/usage/linter.html) | Fast Rust-based linting (Oxc toolchain) |
+## Getting Started
 
-## Getting started
+### 1. Installation
 
 ```bash
 pnpm install
-pnpm dev         # starts both web (port 3000) and mobile (Expo)
 ```
 
-### Individual apps
+### 2. Development
+
+Run both Web and Mobile apps in parallel:
 
 ```bash
-# web only
-cd apps/web && pnpm dev
-
-# mobile only
-cd apps/mobile && pnpm dev
+pnpm dev
 ```
 
-## Linting (oxlint)
+### 3. Individual Commands
 
+| Command | Action |
+| :--- | :--- |
+| `pnpm dev --filter @repo/web` | Start only the Web app |
+| `pnpm dev --filter @repo/mobile` | Start only the Mobile app |
+| `pnpm lint` | Run Oxlint across the entire monorepo |
+| `pnpm type-check` | Run Type checking |
+
+---
+
+## Deployment
+
+### Web (Next.js)
+Optimized for Vercel. Connect your repository and it will automatically detect the TurboRepo setup.
+
+### Mobile (Expo)
+Managed by EAS.
 ```bash
-pnpm lint                  # lint all packages via turbo
-oxlint -c .oxlintrc.json . # run from repo root directly
+cd apps/mobile
+eas build
 ```
 
-## Type-checking
+---
 
-```bash
-pnpm type-check   # runs tsc --noEmit across all packages via turbo
-```
-
-## Build
-
-```bash
-pnpm build        # builds all apps (Next.js builds; mobile uses EAS)
-```
+<div align="center">
+  <sub>Built with by <a href="https://github.com/Its-Satyajit">Satyajit</a></sub>
+</div>

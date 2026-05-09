@@ -1,6 +1,6 @@
 {
   "$schema": "../../node_modules/oxlint/configuration_schema.json",
-  "extends": ["../../packages/config-eslint/react-native.oxlintrc.json"],
+  "extends": ["../../packages/config-lint/react-native.oxlintrc.json"],
   "plugins": ["typescript", "react", "react-hooks"],
   "overrides": [
     {

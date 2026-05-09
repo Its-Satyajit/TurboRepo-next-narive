@@ -1,6 +1,6 @@
 {
   "$schema": "../../node_modules/oxlint/configuration_schema.json",
-  "extends": ["../../packages/config-eslint/next.oxlintrc.json"],
+  "extends": ["../../packages/config-lint/next.oxlintrc.json"],
   "plugins": ["typescript", "react", "react-hooks", "nextjs"],
   "overrides": [
     {

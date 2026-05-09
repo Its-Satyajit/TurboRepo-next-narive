@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.25.0",
-    "@repo/eslint-config": "workspace:*",
+    "@repo/lint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@types/react": "~19.2.2",
     "oxlint": "^1.63.0",
