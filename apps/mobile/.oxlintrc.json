@@ -1,0 +1,12 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../packages/config-eslint/react-native.oxlintrc.json"],
+  "plugins": ["typescript", "react", "react-hooks"],
+  "overrides": [
+    {
+      "files": ["**/*.ts", "**/*.tsx"],
+      "plugins": ["typescript"]
+    }
+  ],
+  "ignorePatterns": ["node_modules/**", ".expo/**", "dist/**"]
+}

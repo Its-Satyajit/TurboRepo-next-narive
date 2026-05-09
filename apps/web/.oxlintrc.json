@@ -1,0 +1,12 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../packages/config-eslint/next.oxlintrc.json"],
+  "plugins": ["typescript", "react", "react-hooks", "nextjs"],
+  "overrides": [
+    {
+      "files": ["**/*.ts", "**/*.tsx"],
+      "plugins": ["typescript"]
+    }
+  ],
+  "ignorePatterns": [".next/**", "node_modules/**"]
+}

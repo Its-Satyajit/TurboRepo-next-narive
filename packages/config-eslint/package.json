@@ -1,0 +1,14 @@
+{
+  "name": "@repo/eslint-config",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "exports": {
+    "./base.oxlintrc.json": "./base.oxlintrc.json",
+    "./next.oxlintrc.json": "./next.oxlintrc.json",
+    "./react-native.oxlintrc.json": "./react-native.oxlintrc.json"
+  },
+  "devDependencies": {
+    "oxlint": "^1.63.0"
+  }
+}
